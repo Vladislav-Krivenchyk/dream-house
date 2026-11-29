@@ -1,0 +1,136 @@
+.icon-phone
+    width: 80px
+    height: 80px
+    position: relative
+    cursor: pointer!important
+    top: -50px
+    z-index: 2
+    &__border-top
+        position: absolute
+        top: 50px
+        width: 80px
+        height: 80px
+        border-radius: 50px
+        border: 1px solid rgba(255, 255, 255, 0.1)
+        align-items: center
+        justify-content: center
+        display: flex
+        animation-name: trin-scale-top
+        animation-duration: 5s
+        animation-iteration-count: infinite
+        animation-timing-function: linear
+        cursor: default
+
+
+
+    &__border-center
+        position: absolute
+        width: 60px
+        height: 60px
+        border-radius: 50%
+        border: 1px solid rgba(255, 255, 255, 0.3)
+        top: 60px
+        left: 10px
+        animation-name: trin-scale-center
+        animation-duration: 6s
+        animation-iteration-count: infinite
+        animation-timing-function: linear
+        cursor: default
+
+
+    &__call
+        position: absolute
+        display: flex
+        align-items: center
+        justify-content: center
+        top: 70px
+        left: 20px
+        width: 40px
+        height: 40px
+        background: rgba(255, 255, 255, 0.15)
+        border-radius: 50%
+        animation-name: trin-call
+        animation-duration: 8s
+        animation-iteration-count: infinite
+        animation-timing-function: linear
+        cursor: pointer
+        z-index: 2
+
+
+@keyframes trin-call
+
+    from
+        transform: rotate3d(0, 0, 1, 0deg)
+
+    20%, 32%, 44%, 56%, 68%
+        transform: rotate3d(0, 0, 1, 0deg)
+
+    23%, 35%, 47%, 59%, 71%
+        transform: rotate3d(0,0,1,15deg)
+
+    26%, 38%, 50%, 62%, 74%
+        transform: rotate3d(0,0,1,0deg)
+
+    29%, 41%, 53%, 65%, 77%
+        transform: rotate3d(0,0,1,-15deg)
+
+    80%
+        transform: rotate3d(0, 0, 1, 0deg)
+
+
+
+@keyframes trin-scale-center
+
+    0%, 100%
+        transform: scale(1)
+        transition: transform 4s ease-in
+
+    18%, 36%, 54%, 72%
+        transform: scale(1.1)
+        transition: transform 4s ease-in
+
+    21%, 39%, 57%, 75%
+        transform: scale(1.2)
+        transition: transform 4s ease-in
+
+    24%, 42%, 60%, 78%
+        transform: scale(1.3)
+        transition: transform 4s ease-in
+
+    27%, 45%, 63%, 81%
+        transform: scale(1.4)
+        transition: transform 4s ease-in
+
+    30%, 48%, 66%, 84%
+        transform: scale(1.6)
+        transition: transform 5s ease-in
+
+
+
+
+
+@keyframes trin-scale-top
+
+    0%, 100%
+       transform: scale(1)
+       transition: transform 4s ease-in
+
+    18%, 36%, 54%, 72%
+        transform: scale(1.2)
+        transition: transform 4s ease-in
+
+    21%, 39%, 57%, 75%
+        transform: scale(1.3)
+        transition: transform 4s ease-in
+
+    24%, 42%, 60%, 78%
+        transform: scale(1.4)
+        transition: transform 4s ease-in
+
+    27%, 45%, 63%, 81%
+        transform: scale(1.5)
+        transition: transform 4s ease-in
+
+    30%, 48%, 66%, 84%
+        transform: scale(1.7)
+        transition: transform 5s ease-in
